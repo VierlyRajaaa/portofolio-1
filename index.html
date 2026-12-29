@@ -1,97 +1,186 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio | Vierly Raja</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2225%22 fill=%22%232165f5%22/><text x=%2250%22 y=%2267%22 text-anchor=%22middle%22 font-size=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22>V</text></svg>" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio Vierly Raja — karya digital, pengalaman, dan kontak.">
+  <title>Vierly Raja | Portofolio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#" class="logo" aria-label="Kembali ke atas">
-        <span class="logo-mark">V</span>
-        <span>Vierly<span class="logo-dot">.</span></span>
-      </a>
-      <button id="theme-toggle" class="btn-outline" type="button" aria-label="Ganti tema">
-        <span class="theme-icon" aria-hidden="true">☾</span>
-        <span class="theme-text">Tema Gelap</span>
-      </button>
-    </div>
+  <header>
+    <a href="#tentang" class="logo">Vierly<span>.</span></a>
+    <nav aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#karya">Karya</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#komentar">Komentar</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="badge"><span class="status-dot"></span>RPL Student</p>
-        <h1>Halo, saya<br><span>Vierly Raja</span></h1>
-        <p class="lead">Saya seorang siswa RPL yang tertarik membangun website yang bersih, mudah digunakan, dan responsif.</p>
-        <div class="hero-actions">
-          <a href="#proyek" class="btn-primary">Lihat Proyek <span aria-hidden="true">→</span></a>
-          <a href="#tentang" class="btn-secondary">Tentang Saya</a>
+  <main>
+    <section id="tentang" class="hero">
+      <div class="hero-content">
+        <img src="img/img/profile.jpg" alt="Foto profil Vierly Raja" class="avatar">
+        <p class="eyebrow">Portfolio &amp; Creative Digital</p>
+        <h1>Halo, Saya <span>Vierly Raja</span></h1>
+        <p class="hero-description">Kreator digital yang berfokus pada karya visual, pengembangan web, dan solusi teknologi. Mari melihat karya serta pengalaman saya.</p>
+        <div class="social-links">
+          <a href="#karya" class="btn btn-web">Lihat Karya</a>
+          <a href="https://www.instagram.com/vierlyrajaaa" target="_blank" rel="noopener" class="btn btn-ig">Instagram</a>
+          <a href="https://www.facebook.com/share/1EJHM6ngrV/" target="_blank" rel="noopener" class="btn btn-fb">Facebook</a>
         </div>
-      </div>
-
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="profile-card">
-          <div class="profile-grid"></div>
-          <div class="avatar">V</div>
-          <div class="profile-name">
-            <strong>Vierly Raja</strong>
-            <small>RPL Student</small>
-          </div>
-        </div>
-        <span class="code-tag tag-one">&lt;/&gt;</span>
-        <span class="code-tag tag-two">{ }</span>
       </div>
     </section>
 
-    <section id="tentang" class="about">
-      <div>
-        <p class="section-label">Tentang Saya</p>
-        <h2>Belajar membangun solusi digital yang bermanfaat.</h2>
-      </div>
-      <p>Saya menikmati proses mengubah ide menjadi tampilan web yang bersih, mudah digunakan, dan responsif di berbagai perangkat.</p>
-    </section>
-
-    <section id="proyek" class="section">
+    <section id="karya" class="container">
       <div class="section-heading">
-        <div>
-          <p class="section-label">Proyek</p>
-          <h2>Karya Pilihan</h2>
-        </div>
-        <p>Beberapa hasil belajar dan eksplorasi yang telah saya buat.</p>
+        <h2 class="section-title">Karya Pilihan</h2>
+        <p>Pilih kategori untuk melihat karya yang tersedia.</p>
       </div>
-      <div class="grid">
-        <article class="card">
-          <span class="card-number">01</span>
-          <h3>Website Portofolio</h3>
-          <p>Website pribadi untuk menampilkan profil, kemampuan, dan proyek yang telah dibuat.</p>
-          <span class="tag">HTML &bull; CSS &bull; JavaScript</span>
+
+      <div class="filter-buttons" aria-label="Filter karya">
+        <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+        <button type="button" class="filter-btn" data-filter="web">Front End Web</button>
+        <button type="button" class="filter-btn" data-filter="ig">Java</button>
+        <button type="button" class="filter-btn" data-filter="fb">Laravel</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="card" data-category="web">
+          <div class="card-thumb thumb-web">Front End Web</div>
+          <div class="card-body">
+            <span class="card-label">Front End Web</span>
+            <h3>Pemrograman Front End Web dengan Bootstrap</h3>
+            <p>Pembuatan antarmuka web responsif menggunakan HTML, CSS, JavaScript, dan Bootstrap.</p>
+          </div>
         </article>
-        <article class="card">
-          <span class="card-number">02</span>
-          <h3>Aplikasi Absensi</h3>
-          <p>Proyek aplikasi sederhana untuk mencatat kehadiran dengan tampilan yang mudah digunakan.</p>
-          <span class="tag">HTML &bull; CSS &bull; PHP</span>
+
+        <article class="card" data-category="ig">
+          <div class="card-thumb thumb-social">Java</div>
+          <div class="card-body">
+            <span class="card-label">Instagram</span>
+            <h3>Java Fundamental Programming</h3>
+            <p>Materi dasar pemrograman Java sebagai fondasi untuk memahami pengembangan perangkat lunak.</p>
+          </div>
         </article>
-        <article class="card">
-          <span class="card-number">03</span>
-          <h3>Sistem Manajemen</h3>
-          <p>Proyek latihan untuk mengelola data secara terstruktur dan menampilkan informasi dengan jelas.</p>
-          <span class="tag">PHP &bull; MySQL</span>
+
+        <article class="card" data-category="fb">
+          <div class="card-thumb thumb-framework">Laravel</div>
+          <div class="card-body">
+            <span class="card-label">FrameWork Laravel</span>
+            <h3>Pemrograman Web menggunakan Framework Laravel</h3>
+            <p>Pengenalan Laravel untuk membangun aplikasi web modern dengan struktur yang terorganisir.</p>
+          </div>
         </article>
+      </div>
+    </section>
+
+    <section id="pengalaman" class="experience-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Journey</p>
+          <h2 class="section-title">Pengalaman</h2>
+          <p>Ringkasan peran, tanggung jawab teknis, dan proyek yang pernah dikerjakan.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Jenis pengalaman">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="work">Magang</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="project">Proyek</button>
+        </div>
+
+        <div class="timeline" id="tab-work" role="tabpanel">
+          <article class="timeline-item">
+            <div class="item-top">
+              <div>
+                <p class="role-title">Magang RPL &amp; Jaringan</p>
+                <h3>Fivestar Teknologi Nusantara</h3>
+              </div>
+              <span class="period-badge">Jan 2027 – Jul 2027</span>
+            </div>
+            <p>Mempelajari pengembangan aplikasi berbasis RPL dan dasar administrasi jaringan, termasuk pemeliharaan sistem, konfigurasi perangkat, serta pemecahan masalah teknis.</p>
+            <div class="skill-list">
+              <span>Rekayasa Perangkat Lunak</span>
+              <span>Pengembangan Web</span>
+              <span>Dasar Jaringan</span>
+              <span>Troubleshooting</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="timeline hidden" id="tab-project" role="tabpanel">
+          <article class="timeline-item">
+            <div class="item-top">
+              <div>
+                <p class="role-title">Technical Project</p>
+                <h3>Monitoring Jaringan &amp; Dokumentasi Lab</h3>
+              </div>
+              <span class="period-badge">Jan 2027 – Jul 2027</span>
+            </div>
+            <p>Menyusun topologi jaringan, konfigurasi dasar perangkat, serta dokumentasi pemantauan status layanan dan penanganan gangguan.</p>
+            <div class="skill-list">
+              <span>Routing &amp; Switching</span>
+              <span>Linux Basics</span>
+              <span>Documentation</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="komentar" class="container comment-section">
+      <div class="section-heading">
+        <p class="eyebrow">Feedback</p>
+        <h2 class="section-title">Tinggalkan Komentar</h2>
+        <p>Komentar disimpan secara lokal pada browser ini.</p>
+      </div>
+
+      <div class="comment-layout">
+        <form id="comment-form" class="panel">
+          <div class="field">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" maxlength="60" placeholder="Masukkan nama" required>
+          </div>
+          <div class="field">
+            <label>Rating</label>
+            <div class="rating-row">
+              <div class="stars" id="star-group" role="group" aria-label="Pilih rating">
+                <button type="button" class="star-btn active" data-value="1" aria-label="1 bintang">★</button>
+                <button type="button" class="star-btn active" data-value="2" aria-label="2 bintang">★</button>
+                <button type="button" class="star-btn active" data-value="3" aria-label="3 bintang">★</button>
+                <button type="button" class="star-btn active" data-value="4" aria-label="4 bintang">★</button>
+                <button type="button" class="star-btn active" data-value="5" aria-label="5 bintang">★</button>
+              </div>
+              <span id="rating-text">5 / 5</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="pesan">Komentar</label>
+            <textarea id="pesan" maxlength="500" placeholder="Tulis komentar..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Kirim Komentar</button>
+          <p id="status-msg" class="status-msg" aria-live="polite"></p>
+        </form>
+
+        <section class="panel comments-panel" aria-live="polite">
+          <div class="list-header">
+            <h3>Komentar Terbaru</h3>
+            <span id="comment-count">0 komentar</span>
+          </div>
+          <div id="comment-list"></div>
+        </section>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Vierly Raja</p>
+  <footer id="kontak">
+    <div>
+      <h2>Terhubung dengan saya</h2>
+      <p>vierlyrajaarifgandasyahputra@gmail.com</p>
     </div>
+    <button id="copy-email" type="button" data-email="vierlyrajaarifgandasyahputra@gmail.com" class="copy-email">Salin Email</button>
+    <p>&copy; 2026 Vierly Raja.</p>
   </footer>
 
   <script src="assets/js/script.js"></script>
